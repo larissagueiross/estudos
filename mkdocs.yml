@@ -1,0 +1,27 @@
+
+site_name: Estudos
+site_description: Meu espaço pessoal de aprendizagem e organização acadêmica.
+
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - scheme: default
+      primary: purple
+      accent: deep purple
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+
+nav:
+  - Início: index.md
+  - Disciplinas:
+      - Leitura e Produção de Textos: leitura/index.md
+      - Introdução aos Estudos Literários: literatura/index.md
+      - Habilidades Integradas da Língua Inglesa: ingles/index.md
+      - Fundamentos da Educação: fundamentos/index.md
+      - Introdução aos Estudos Linguísticos: linguistica/index.md
+  - Materiais de Estudo: materiais/index.md
