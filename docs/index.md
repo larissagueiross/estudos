@@ -1,30 +1,60 @@
 
-# Bem-vindo (a) ao Estudos! 🌷
+# Estudos: Letras - Português e Inglês 🌷
 
-Um espaço dedicado à aprendizagem, à organização acadêmica e à construção do conhecimento.
+### Um espaço para aprender, descobrir e compartilhar conhecimento.
 
-Aqui reúno meus estudos, anotações, materiais de aula e ferramentas de revisão.
+Seja bem-vindo(a) ao meu espaço de aprendizagem!
 
-## Meu espaço de aprendizagem
-
-Este ambiente foi criado para acompanhar minha trajetória acadêmica, facilitar os estudos e compartilhar conhecimentos.
-
-## 📚 Minhas disciplinas
-
-- [Leitura e Produção de Textos](leitura/index.md)
-- [Introdução aos Estudos Literários](literatura/index.md)
-- [Habilidades Integradas da Língua Inglesa](ingles/index.md)
-- [Fundamentos da Educação](fundamentos/index.md)
-- [Introdução aos Estudos Linguísticos](linguistica/index.md)
-
-## ✨ Ferramentas de estudo
-
-- Resumos e anotações;
-- Flashcards;
-- Exercícios;
-- Revisões;
-- Materiais complementares.
+Aqui é um ambiente de organização acadêmica, em que estão reunidos conteúdos, leituras, anotações e ferramentas que acompanham minha trajetória na graduação em Letras.
 
 ---
 
-*Aprender é um processo contínuo.*
+## 📚 Minha jornada acadêmica
+
+Aqui você encontra os conteúdos organizados por disciplina, além de materiais complementares para aprofundar os estudos.
+
+## Disciplinas do 1º período
+
+### 📖 Leitura e Produção de Textos
+
+Estudos sobre leitura, escrita, interpretação e produção textual.
+
+[Explorar disciplina →](leitura/index.md)
+
+### 📚 Introdução aos Estudos Literários
+
+Leituras, obras literárias, autores e reflexões sobre literatura.
+
+[Explorar disciplina →](literatura/index.md)
+
+### 🇬🇧 Habilidades Integradas da Língua Inglesa
+
+Vocabulário, gramática, leitura e práticas da língua inglesa.
+
+[Explorar disciplina →](ingles/index.md)
+
+### 🎓 Fundamentos da Educação
+
+Pensadores, correntes filosóficas e reflexões sobre educação.
+
+[Explorar disciplina →](fundamentos/index.md)
+
+### 🔎 Introdução aos Estudos Linguísticos
+
+Linguagem, língua, conceitos e teorias linguísticas.
+
+[Explorar disciplina →](linguistica/index.md)
+
+---
+
+## ✨ Biblioteca de apoio
+
+Um espaço dedicado a materiais complementares, pesquisa acadêmica e ferramentas de aprendizagem.
+
+[Conhecer materiais de estudo →](materiais/index.md)
+
+---
+
+“A palavra é meu domínio sobre o mundo.” — Clarice Lispector.
+
+*Aprender é um processo contínuo. Cada leitura é uma nova possibilidade.*
