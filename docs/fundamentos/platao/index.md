@@ -7,6 +7,15 @@ Aqui estão reunidas as explicações dos conteúdos estudados em aula, as obser
 
 ---
 
+## 📂 Acervo da disciplina
+
+Os materiais de apoio estão organizados no Google Drive, separados de acordo com sua finalidade.
+
+- 📚 [Materiais do professor](https://drive.google.com/drive/folders/1AYUfQbpv3v-irYSvvBlwDjk6yL5ShvyG?usp=drive_link)
+- 📝 [Minhas anotações](https://drive.google.com/drive/folders/15LCFTYT0DjqUdUlIGXjiy6QQPWjG1e2q?usp=drive_link)
+- 📖 [Sínteses e Resumos](https://drive.google.com/drive/folders/1S4_OzPLu6GRMYxojlI5JgU9zeW76Pxxg?usp=drive_link)
+- 📋 [Plano de ensino](https://drive.google.com/file/d/1UDQ5Z-vK19y_KmbuZuI5W0jVkl3lWJsd/view?usp=drive_link)
+
 ## 💡 Ideia central
 
 No Livro VII de *A República*, Platão apresenta a educação como um processo de conversão da alma, no qual o indivíduo deixa de se orientar apenas pelas aparências e pelo conhecimento sensível e passa a buscar o conhecimento verdadeiro.
