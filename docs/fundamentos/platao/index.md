@@ -126,3 +126,49 @@ Na discussão apresentada em aula, Sócrates diferencia conhecimento e sabedoria
 
 Dessa forma, a formação humana não deve estar voltada apenas à aquisição individual de conhecimentos, mas também à busca pelo bem comum. A formação filosófica precisa contribuir para a coletividade, e não apenas para o desenvolvimento individual.
 
+
+---
+
+## 5. A formação intelectual: disciplinas propedêuticas
+
+Platão analisa que alguns conhecimentos contribuem para a conversão da alma, enquanto outros não possuem a mesma função (521d).
+
+As disciplinas propedêuticas são conhecimentos preparatórios que auxiliam na formação intelectual, estimulando o pensamento e preparando o indivíduo para alcançar conhecimentos superiores.
+
+Conforme a explicação apresentada em aula, podemos estabelecer a seguinte relação:
+
+- **Ginástica e música:** estão relacionadas ao Devir, pois envolvem o exercício do corpo e as sensações.
+- **Aritmética e cálculo:** estimulam o raciocínio e o pensamento.
+- **Geometria:** permite compreender relações e formas que ultrapassam a percepção imediata dos sentidos.
+- **Astronomia:** estimula a investigação e a compreensão racional dos movimentos celestes.
+
+Na interpretação discutida em aula, aritmética, cálculo, geometria e astronomia estão relacionados ao Ser, pois estimulam o pensamento e permitem ultrapassar uma percepção limitada aos sentidos (522–531).
+
+Essas disciplinas representam uma preparação para uma etapa superior da formação intelectual: a dialética (531d).
+
+## 6. A dialética como conhecimento superior
+
+A dialética representa uma etapa superior da formação intelectual, desenvolvida após as disciplinas propedêuticas (532–535).
+
+Ela permite avançar para uma compreensão mais elevada da realidade, relacionando o conhecimento à sabedoria e à ética.
+
+A dialética também se relaciona à passagem da opinião para a inteligência:
+
+- **Opinião:** está associada às aparências, à conjectura e àquilo que acreditamos a partir de nossa percepção.
+- **Inteligência:** busca compreender a realidade por meio do pensamento e da razão.
+
+Na discussão apresentada em aula, a dialética ocupa uma posição intermediária: é mais obscura que a ciência, relacionada ao Ser, e mais clara que a opinião, relacionada ao Devir (533d).
+
+Dessa forma, ela permite questionar aquilo que antes era considerado verdadeiro e avançar em direção ao conhecimento verdadeiro (534a–b).
+
+### A dialética e o retorno à caverna
+
+Os prisioneiros da caverna representam a opinião. Eles não são incapazes de pensar; o problema é que seu entendimento está limitado à realidade que conhecem.
+
+A dialética procura superar essa limitação, estimulando um pensamento capaz de questionar, refletir e buscar a verdade.
+
+Ela também se relaciona ao retorno do filósofo à caverna. Depois de alcançar uma compreensão mais elevada da realidade, ele precisa voltar e utilizar o conhecimento adquirido para orientar aqueles que ainda estão presos às aparências.
+
+Assim, a sabedoria não se limita à contemplação da verdade, mas também envolve a responsabilidade de agir em benefício coletivo da cidade (534c).
+
+Portanto, as disciplinas propedêuticas preparam a alma para conhecer, enquanto a dialética permite avançar em direção a uma compreensão superior, que orienta a ação para o Bem comum.
