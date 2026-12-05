@@ -1,0 +1,35 @@
+:root {
+  --md-primary-fg-color: #b99bd8;
+  --md-primary-fg-color--light: #d8c5eb;
+  --md-primary-fg-color--dark: #9472b5;
+  --md-accent-fg-color: #a989ca;
+}
+
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #fcfaff;
+  --md-default-fg-color: #51485b;
+  --md-typeset-a-color: #9873ba;
+}
+
+.md-header {
+  box-shadow: none;
+}
+
+.md-tabs {
+  background-color: #b99bd8;
+}
+
+.md-content h1,
+.md-content h2,
+.md-content h3 {
+  color: #665477;
+  font-weight: 400;
+}
+
+.md-typeset a {
+  color: #9873ba;
+}
+
+.md-typeset a:hover {
+  color: #765493;
+}
