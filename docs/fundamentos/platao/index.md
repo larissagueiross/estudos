@@ -232,3 +232,40 @@ Por fim, Platão defende que os melhores governantes são aqueles que menos dese
 Aqueles que buscam o governo por interesses particulares podem agir como se a cidade fosse propriedade sua. Em contrapartida, os filósofos devem colocar os interesses coletivos acima de suas próprias individualidades.
 
 Dessa forma, a formação filosófica não tem como finalidade apenas o conhecimento individual, mas a preparação de governantes capazes de orientar a cidade pela justiça e pelo bem comum.
+
+---
+
+## 8. Principais tópicos para revisão
+
+### Platão e sua filosofia
+- **Sofistas × Platão:** diferença entre a persuasão e a busca pela verdade.
+- **Dualismo platônico:** distinção entre Ser e Devir.
+- **Mundo sensível:** realidade percebida pelos sentidos, relacionada à mudança e às aparências.
+- **Mundo inteligível:** realidade alcançada pela razão, relacionada ao conhecimento verdadeiro.
+
+### O mito da caverna
+- **Caverna:** representa a condição de ignorância e o mundo das aparências.
+- **Prisioneiros:** representam aqueles que tomam as aparências como verdade.
+- **Libertação:** representa o processo de educação e busca pelo conhecimento.
+- **Sol:** representa a Ideia do Bem.
+- **Retorno à caverna:** representa a responsabilidade do filósofo com a sociedade.
+
+### Conhecimento e educação
+- **Opinião × conhecimento verdadeiro:** diferença entre acreditar nas aparências e compreender a verdade.
+- **Conversão da alma:** movimento de direcionamento da alma em busca do conhecimento.
+- **Reminiscência:** relacionada à concepção platônica de que conhecer envolve recordar.
+- **Dialética:** caminho racional que conduz ao conhecimento das ideias.
+- **Formação filosófica:** processo gradual de preparação intelectual e moral.
+
+### Política e sociedade
+- **Filósofo-governante:** aquele que conhece o Bem e está preparado para governar.
+- **Bem comum:** a cidade deve buscar a felicidade da coletividade, não apenas de uma classe.
+- **Responsabilidade política:** o filósofo deve retornar à caverna e colocar seu conhecimento a serviço da cidade.
+- **Educação pública:** formação que envolve compromisso e responsabilidade com a sociedade.
+- **Verdadeiro governante:** não busca o poder por ambição ou interesses particulares, mas pela justiça e pelo bem comum.
+
+---
+
+> “A educação não é o que alguns proclamam que ela é: colocar a ciência na alma que dela carece, como se se colocasse a vista em olhos cegos. [...] A educação é a arte da conversão da alma.”
+>
+> — Platão, *A República*, Livro VII (518b–d).
