@@ -8,6 +8,9 @@ Aqui vou organizar os conteúdos das aulas, conceitos filosóficos, autores e re
 ## Conteúdos da disciplina
 
 Espaço destinado aos temas estudados durante o período.
+### 01. Livro VII de A República — Platão
+
+[ Acessar conteúdo → ](platao/index.md)
 
 ## Anotações das aulas
 
