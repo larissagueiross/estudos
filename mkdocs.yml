@@ -27,3 +27,5 @@ nav:
       - Fundamentos da Educação: fundamentos/index.md
       - Introdução aos Estudos Linguísticos: linguistica/index.md
   - Materiais de Estudo: materiais/index.md
+extra_css:
+  - stylesheets/extra.css
