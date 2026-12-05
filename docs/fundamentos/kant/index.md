@@ -122,3 +122,32 @@ A expressão representa o convite de Kant à autonomia intelectual. O indivíduo
 | Menoridade por culpa própria | Filósofos que conhecem a verdade, mas não querem retornar à caverna e assumir suas responsabilidades com a cidade. | Indivíduo que possui entendimento, mas não tem coragem de utilizá-lo. |
 
 **Reflexão:** conhecer não é suficiente. É necessário ter coragem para utilizar o conhecimento e transformar a própria maneira de pensar e agir.
+
+
+### 3. Causas da menoridade: preguiça, covardia e tutores
+
+Kant explica que é cômodo permanecer na menoridade. Muitas vezes, o indivíduo possui capacidade de pensar por si mesmo, mas prefere deixar que outras pessoas decidam em seu lugar.
+
+**Preguiça e comodidade**
+
+É mais fácil depender da orientação de alguém do que assumir a responsabilidade pelo próprio entendimento. Kant apresenta exemplos: um livro que pensa por mim, um diretor espiritual que decide minha consciência e um médico que determina minha dieta.
+
+**Covardia e medo**
+
+A saída da menoridade exige decisão e coragem. Na aula, o professor destacou que a covardia também possui razões concretas: governos e igrejas intolerantes perseguiam aqueles que expressavam livremente suas ideias.
+
+Aprender a caminhar com as próprias pernas envolve riscos, erros e a possibilidade de cair e levantar. O indivíduo que permanece na menoridade evita essa responsabilidade.
+
+**Os tutores**
+
+Os tutores são aqueles que assumem o lugar do entendimento de outras pessoas, orientando-as de modo que se tornem dependentes. Kant compara esse processo à domesticação de animais: os tutores fazem os indivíduos acreditarem que caminhar sozinhos é perigoso.
+
+Preceitos e fórmulas prontas funcionam como grilhões da menoridade, pois limitam o exercício do pensamento próprio.
+
+**Relação com a atualidade**
+
+Na discussão em sala, o professor relacionou a ideia de tutores à influência de pessoas sem formação adequada e ao uso da inteligência artificial quando ela produz no lugar do estudante.
+
+A informação, por si só, não representa conhecimento. O conhecimento precisa ser construído por meio do estudo, da reflexão e do exercício do próprio entendimento.
+
+**Ideia-chave:** sair da menoridade significa deixar de depender passivamente de orientações externas e assumir a responsabilidade de pensar e agir por conta própria.
