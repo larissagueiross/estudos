@@ -27,7 +27,7 @@ Leituras, obras literárias, autores e reflexões sobre literatura.
 
 [Explorar disciplina →](literatura/index.md)
 
-### 🇬🇧 Habilidades Integradas da Língua Inglesa
+### 🌍 Habilidades Integradas da Língua Inglesa
 
 Vocabulário, gramática, leitura e práticas da língua inglesa.
 
