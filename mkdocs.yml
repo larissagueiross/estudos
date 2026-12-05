@@ -7,8 +7,10 @@ theme:
   language: pt-BR
   palette:
     - scheme: default
-      primary: purple
-      accent: deep purple
+      primary: deep purple
+      accent: purple
+      background: light
+      surface: light
   features:
     - navigation.tabs
     - navigation.sections
