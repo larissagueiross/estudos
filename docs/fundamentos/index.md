@@ -12,6 +12,10 @@ Espaço destinado aos temas estudados durante o período.
 
 [ Acessar conteúdo → ](platao/index.md)
 
+### 02. Resposta à pergunta: O que é Iluminismo? — Immanuel Kant
+
+[ Acessar conteúdo → ](kant/index.md)
+
 ## Anotações das aulas
 
 - Registros das aulas;
