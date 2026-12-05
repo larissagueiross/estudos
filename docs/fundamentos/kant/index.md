@@ -86,3 +86,39 @@ Emancipar-se significa assumir o próprio destino por meio da razão e da autode
 
 > A consciência e a capacidade de compreender a própria condição são fundamentais para a transformação da realidade.
 
+
+### 2. Menoridade e culpa
+
+Kant define a menoridade como a incapacidade de utilizar o próprio entendimento sem a orientação de outra pessoa.
+
+Essa condição é considerada uma responsabilidade do próprio indivíduo quando sua causa não está na falta de entendimento, mas na ausência de decisão e coragem para pensar por conta própria.
+
+Para Kant, muitas pessoas permanecem na menoridade porque é mais cômodo deixar que outras pensem e decidam por elas.
+
+#### A diferença entre ignorância e menoridade culpada
+
+É importante distinguir duas situações:
+
+- **Falta de entendimento:** quando o indivíduo não possui conhecimento ou capacidade suficiente para compreender determinada questão. Nesse caso, não há culpa pela condição.
+- **Menoridade culpada:** quando o indivíduo possui entendimento, mas não tem coragem ou iniciativa para utilizá-lo de maneira autônoma.
+
+Na explicação do professor, o problema não é simplesmente não saber, mas saber que é necessário pensar e agir e, ainda assim, não fazê-lo.
+
+#### Sapere aude!
+
+O lema do Esclarecimento é:
+
+> "Sapere aude! Tem a coragem de te servires do teu próprio entendimento!"
+
+A expressão representa o convite de Kant à autonomia intelectual. O indivíduo precisa abandonar a dependência do pensamento alheio e assumir a responsabilidade pelo próprio entendimento.
+
+#### Relação com Platão
+
+É possível estabelecer uma comparação entre a menoridade em Kant e o pensamento de Platão, especialmente em relação ao Mito da Caverna.
+
+| Situação | Platão | Kant |
+|---|---|---|
+| Menoridade por ignorância | Prisioneiros que nunca saíram da caverna. | Indivíduo que não possui entendimento. |
+| Menoridade por culpa própria | Filósofos que conhecem a verdade, mas não querem retornar à caverna e assumir suas responsabilidades com a cidade. | Indivíduo que possui entendimento, mas não tem coragem de utilizá-lo. |
+
+**Reflexão:** conhecer não é suficiente. É necessário ter coragem para utilizar o conhecimento e transformar a própria maneira de pensar e agir.
