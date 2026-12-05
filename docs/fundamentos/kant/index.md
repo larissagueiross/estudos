@@ -29,3 +29,60 @@ A menoridade consiste na incapacidade de utilizar o próprio entendimento sem a 
 Seu lema é *Sapere aude!*: **tem a coragem de te servires do teu próprio entendimento!**
 
 O esclarecimento exige autonomia intelectual e liberdade para fazer uso público da razão. Portanto, não basta conhecer: é necessário ter coragem para utilizar o próprio entendimento.
+
+
+---
+
+## 📚 Conteúdo
+
+### 1. Contextualização histórica: o Iluminismo
+
+O Iluminismo foi um movimento filosófico marcado pela valorização da razão como instrumento de esclarecimento da sociedade. Não constituiu uma escola filosófica única, mas reuniu diferentes pensadores que defendiam a capacidade humana de compreender e transformar a realidade por meio do pensamento racional.
+
+#### A burguesia e o Iluminismo
+
+O movimento iluminista foi porta-voz de valores burgueses, representando um momento de amadurecimento da consciência de classe da burguesia.
+
+Na sociedade estamental, a burguesia possuía importância econômica e administrativa, mas não desfrutava do mesmo prestígio político e dos privilégios da nobreza.
+
+O percurso histórico apresentado em aula compreende:
+
+- Surgimento dos burgos e das universidades;
+- Renascimento: primeira grande manifestação cultural da burguesia;
+- Iluminismo;
+- Revoluções burguesas.
+
+#### Iluminismo e crítica ao absolutismo
+
+Os pensadores iluministas questionavam o absolutismo e o direito divino dos reis, contestando as justificativas utilizadas para legitimar a concentração do poder político nas mãos do soberano.
+
+Entre os pensadores discutidos em aula, destacam-se:
+
+**John Locke**
+
+- Defendia que a mente humana é uma *tábula rasa*.
+- A ausência de ideias inatas fundamentava a compreensão de que os seres humanos nascem iguais.
+- Essa concepção se opunha aos privilégios estabelecidos pela nobreza.
+
+**Jean-Jacques Rousseau**
+
+- Defendia que o ser humano nasce livre e igual, possuindo também a piedade natural.
+- Considerava que a sociedade, especialmente a partir da propriedade privada, contribuiu para a corrupção humana.
+- O contrato social deveria transformar os direitos naturais em direitos civis garantidos pelas leis.
+
+#### Kant e seu contexto histórico
+
+Kant escreveu seu texto em 1784, na Prússia, durante o governo de Frederico II, que permitia a liberdade de pensamento.
+
+O texto foi publicado cinco anos antes da Revolução Francesa. As revoluções Inglesa e Americana já haviam ocorrido.
+
+#### A emancipação e o mundo moderno
+
+Na interpretação apresentada em aula, a modernidade representa um período em que o destino humano deixa de ser entendido como algo previamente determinado.
+
+Emancipar-se significa assumir o próprio destino por meio da razão e da autodeterminação.
+
+**Ideia importante da aula:** somos as escolhas que fazemos.
+
+> A consciência e a capacidade de compreender a própria condição são fundamentais para a transformação da realidade.
+
