@@ -151,3 +151,30 @@ Na discussão em sala, o professor relacionou a ideia de tutores à influência 
 A informação, por si só, não representa conhecimento. O conhecimento precisa ser construído por meio do estudo, da reflexão e do exercício do próprio entendimento.
 
 **Ideia-chave:** sair da menoridade significa deixar de depender passivamente de orientações externas e assumir a responsabilidade de pensar e agir por conta própria.
+
+
+### 4. Primeira condição do esclarecimento: a natureza racional
+
+Para Kant, a natureza humana possui uma vocação para o exercício da razão. O ser humano não deve permanecer sob a orientação permanente de outras pessoas, pois possui a capacidade de desenvolver o próprio entendimento.
+
+**A razão como potência**
+
+Na explicação do professor, a razão foi apresentada como uma potência, comparável a uma semente de laranja: ela já possui a possibilidade de se desenvolver, mas precisa ser cultivada para alcançar sua realização.
+
+Assim, não basta possuir a capacidade de pensar. É necessário exercitá-la.
+
+**Razão e dignidade humana**
+
+A razão está relacionada à dignidade humana. Por meio dela, podemos refletir, dialogar e resolver conflitos sem recorrer à força.
+
+O professor destacou que a natureza não destinou o ser humano a permanecer na ignorância, mas a desenvolver sua capacidade racional.
+
+**Relação com Aristóteles**
+
+Na aula, foi estabelecida uma aproximação com Aristóteles, para quem não há felicidade sem razão. A racionalidade, portanto, é fundamental para a realização humana.
+
+**Consequência da menoridade**
+
+Permanecer na menoridade significa impedir o desenvolvimento da própria capacidade racional. Em vez de exercer o entendimento, o indivíduo continua dependente de orientações externas.
+
+**Ideia-chave:** a razão é uma capacidade própria do ser humano, mas precisa ser desenvolvida e exercitada. O esclarecimento representa a realização dessa potencialidade.
