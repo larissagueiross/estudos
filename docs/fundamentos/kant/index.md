@@ -20,6 +20,7 @@ Os materiais de apoio estão organizados no Google Drive, separados de acordo co
 
 ---
 
+
 ## 💡 Ideia central
 
 O Iluminismo (Esclarecimento) é definido por Kant como a saída do ser humano da menoridade da qual ele próprio é culpado.
@@ -32,6 +33,7 @@ O esclarecimento exige autonomia intelectual e liberdade para fazer uso público
 
 
 ---
+
 
 ## 📚 Conteúdo
 
@@ -178,3 +180,33 @@ Na aula, foi estabelecida uma aproximação com Aristóteles, para quem não há
 Permanecer na menoridade significa impedir o desenvolvimento da própria capacidade racional. Em vez de exercer o entendimento, o indivíduo continua dependente de orientações externas.
 
 **Ideia-chave:** a razão é uma capacidade própria do ser humano, mas precisa ser desenvolvida e exercitada. O esclarecimento representa a realização dessa potencialidade.
+
+
+### 5. Segunda condição do esclarecimento: a liberdade
+
+Para Kant, a liberdade é uma condição política fundamental para que o esclarecimento aconteça. Embora poucos indivíduos consigam sair sozinhos da menoridade, um público pode esclarecer a si mesmo quando possui liberdade para utilizar a própria razão.
+
+**A liberdade como condição política**
+
+Na explicação do professor:
+- A natureza racional é a condição natural do esclarecimento.
+- A liberdade é sua condição política.
+- Quando existe liberdade garantida por lei, as pessoas podem expressar suas ideias sem medo, embora ainda precisem superar a preguiça e a falta de coragem.
+
+**Liberdade em Hobbes e Kant**
+
+O professor estabeleceu uma comparação entre os dois filósofos:
+
+| Aspecto | Hobbes | Kant (na interpretação da aula) |
+|---|---|---|
+| Conceito de liberdade | Ausência de impedimentos. | Consciência das leis que garantem a liberdade. |
+| Consequência | Sem uma autoridade comum, existe o risco de conflito entre todos. | As pessoas participam da construção consciente de leis que garantam a liberdade coletiva. |
+| Relação com o poder | O contrato transfere poder ao soberano. | É possível obedecer às leis e também criticá-las publicamente. |
+
+**Liberdade de pensamento**
+
+Kant defende que a liberdade de fazer uso público da razão é indispensável ao esclarecimento. Por isso, governos autoritários representam obstáculos ao restringirem a expressão e a circulação de ideias.
+
+O professor também destacou que a liberdade de pensamento envolve outras liberdades, como a liberdade de expressão e a liberdade religiosa.
+
+**Ideia-chave:** a natureza oferece ao ser humano a capacidade de pensar, mas a liberdade política permite que essa capacidade seja exercida publicamente e contribua para o esclarecimento coletivo.
