@@ -321,29 +321,6 @@ Portanto, o esclarecimento não é algo concluído, mas um processo em desenvolv
 
 Kant reconhece que, durante o governo de Frederico II, na Prússia, existiam condições políticas mais favoráveis à liberdade de pensamento, especialmente em matéria religiosa.
 
-## 📝 Síntese geral
-
-Para Kant, o Iluminismo é o processo pelo qual o ser humano sai da menoridade e passa a utilizar o próprio entendimento sem depender da orientação de outra pessoa. Essa saída exige coragem e decisão, pois o problema não está necessariamente na falta de capacidade de pensar, mas na falta de iniciativa para agir por conta própria.
-
-O lema **“Sapere aude!”** — tem a coragem de te servires do teu próprio entendimento — expressa essa proposta de autonomia. Entretanto, o esclarecimento não depende apenas da vontade individual: também exige liberdade, especialmente para que as pessoas possam fazer uso público da razão.
-
-Kant distingue o uso público da razão, que deve ser livre, do uso privado, relacionado ao exercício de uma função ou cargo, no qual pode haver limites e obediência. Assim, é possível cumprir as responsabilidades de uma função e, ao mesmo tempo, apresentar críticas e argumentos publicamente para aperfeiçoar as instituições.
-
-A transformação do pensamento não acontece simplesmente por meio de uma revolução. Ela exige um processo gradual de esclarecimento, no qual as pessoas desenvolvem sua capacidade de pensar, questionar e participar da transformação da realidade. Por isso, as instituições também devem poder ser questionadas e reformadas.
-
-Kant considera que sua época ainda não era plenamente esclarecida, mas vivia um período de esclarecimento. O progresso da razão depende da liberdade de pensamento e da possibilidade de crítica. Desse modo, o Iluminismo representa uma busca contínua pela autonomia, pela dignidade humana e pela construção de uma sociedade na qual as pessoas possam pensar por si mesmas.
-
-### Percurso do pensamento de Kant
-
-1. **Menoridade culpada:** dependência da orientação de outras pessoas por falta de decisão e coragem.
-2. **Coragem de pensar:** uso do próprio entendimento — *Sapere aude!*
-3. **Natureza racional:** capacidade humana de desenvolver a razão.
-4. **Liberdade:** condição política para o exercício público da razão.
-5. **Uso público e privado:** equilíbrio entre responsabilidade, obediência e liberdade de crítica.
-6. **Reforma das instituições:** transformação por meio do pensamento crítico, não apenas pela força.
-7. **Esclarecimento gradual:** processo contínuo de desenvolvimento da autonomia e da razão.
-Entretanto, essas condições não significavam que toda a população já tivesse alcançado o esclarecimento.
-
 **A explicação do professor**
 
 Na aula, o professor destacou que alguns indivíduos conseguiram se esclarecer por esforço próprio, mas a multidão ainda estava nesse processo.
@@ -380,3 +357,29 @@ O professor relacionou essa visão à maneira como interpretamos a história atu
 Foi destacado que a história não possui necessariamente um sentido único e imutável: cada época atribui sentidos diferentes ao seu próprio percurso histórico.
 
 **Ideia-chave:** para Kant, o esclarecimento está relacionado ao progresso da razão e à valorização da dignidade humana. Esse processo pode sofrer obstáculos, mas depende da liberdade de pensamento e do exercício público da razão.
+
+## 📝 Síntese geral
+
+Para Kant, o Iluminismo é o processo pelo qual o ser humano sai da menoridade e passa a utilizar o próprio entendimento sem depender da orientação de outra pessoa. Essa saída exige coragem e decisão, pois o problema não está necessariamente na falta de capacidade de pensar, mas na falta de iniciativa para agir por conta própria.
+
+O lema **“Sapere aude!”** — tem a coragem de te servires do teu próprio entendimento — expressa essa proposta de autonomia. Entretanto, o esclarecimento não depende apenas da vontade individual: também exige liberdade, especialmente para que as pessoas possam fazer uso público da razão.
+
+Kant distingue o uso público da razão, que deve ser livre, do uso privado, relacionado ao exercício de uma função ou cargo, no qual pode haver limites e obediência. Assim, é possível cumprir as responsabilidades de uma função e, ao mesmo tempo, apresentar críticas e argumentos publicamente para aperfeiçoar as instituições.
+
+A transformação do pensamento não acontece simplesmente por meio de uma revolução. Ela exige um processo gradual de esclarecimento, no qual as pessoas desenvolvem sua capacidade de pensar, questionar e participar da transformação da realidade. Por isso, as instituições também devem poder ser questionadas e reformadas.
+
+Kant considera que sua época ainda não era plenamente esclarecida, mas vivia um período de esclarecimento. O progresso da razão depende da liberdade de pensamento e da possibilidade de crítica. Desse modo, o Iluminismo representa uma busca contínua pela autonomia, pela dignidade humana e pela construção de uma sociedade na qual as pessoas possam pensar por si mesmas.
+
+### Percurso do pensamento de Kant
+
+1. **Menoridade culpada:** dependência da orientação de outras pessoas por falta de decisão e coragem.
+2. **Coragem de pensar:** uso do próprio entendimento — *Sapere aude!*
+3. **Natureza racional:** capacidade humana de desenvolver a razão.
+4. **Liberdade:** condição política para o exercício público da razão.
+5. **Uso público e privado:** equilíbrio entre responsabilidade, obediência e liberdade de crítica.
+6. **Reforma das instituições:** transformação por meio do pensamento crítico, não apenas pela força.
+7. **Esclarecimento gradual:** processo contínuo de desenvolvimento da autonomia e da razão.
+
+> **“Sapere aude! Tem a coragem de te servires do teu próprio entendimento!”**
+>
+> — Immanuel Kant, *Resposta à pergunta: Que é o Iluminismo?* (1784).
