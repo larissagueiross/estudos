@@ -232,6 +232,44 @@ Na discussão em sala, o professor destacou que a revolução utiliza a força, 
 
 O professor aproximou essa discussão do pensamento de Paulo Freire: a educação não transforma diretamente a realidade; ela transforma as pessoas, que, por sua vez, podem transformar a realidade.
 
+
+### 7. Uso público e uso privado da razão
+
+Kant distingue duas formas de utilizar a razão: o uso público e o uso privado. Essa distinção é fundamental para compreender como o indivíduo pode obedecer às regras de uma função e, ao mesmo tempo, exercer sua liberdade de pensamento.
+
+**Uso público da razão**
+
+É aquele que uma pessoa faz como estudiosa, dirigindo-se ao público leitor para apresentar suas ideias e críticas.
+
+Para Kant, o uso público da razão deve ser sempre livre, pois permite o debate, a reflexão e o avanço do esclarecimento.
+
+**Uso privado da razão**
+
+É aquele realizado no exercício de um cargo ou função confiada ao indivíduo. Nesse contexto, a pessoa pode ter que cumprir determinadas regras e obedecer às orientações da instituição.
+
+Atenção: o termo "privado" não significa algo íntimo ou secreto. Refere-se ao uso da razão dentro de uma função específica.
+
+**Exemplos apresentados por Kant**
+
+| Indivíduo | Uso privado: no exercício da função | Uso público: como estudioso |
+|---|---|---|
+| Oficial | Cumpre as ordens recebidas. | Pode apontar publicamente problemas no serviço militar. |
+| Cidadão diante do fisco | Paga os impostos estabelecidos. | Pode argumentar contra a inconveniência ou injustiça de um tributo. |
+| Clérigo | Ensina a doutrina da Igreja à qual pertence. | Pode apresentar críticas e propor melhorias à doutrina. |
+
+**A explicação do professor**
+
+O professor utilizou a própria atividade docente como exemplo: ao ministrar uma disciplina, ele exerce uma função institucional e segue determinadas responsabilidades, mesmo trabalhando em uma instituição pública. Fora dessa função, pode expressar suas opiniões e participar livremente dos debates.
+
+Também destacou a ideia de Kant: "Raciocinai, mas obedecei!"
+
+Isso significa que é possível cumprir as responsabilidades de uma função e, ao mesmo tempo, questionar e propor mudanças por meio de argumentos.
+
+A obediência, nessa interpretação, está relacionada à responsabilidade. A crítica deve acontecer pelo diálogo e pela argumentação, e não pela imposição da força.
+
+**Ideia-chave:** o uso privado permite o cumprimento das responsabilidades de uma função; o uso público garante a liberdade de criticar, debater e contribuir para o esclarecimento.
+
+
 Assim, a mudança social também depende da formação de indivíduos capazes de pensar criticamente e agir conscientemente.
 
 **Ideia-chave:** derrubar uma estrutura de poder não significa transformar imediatamente o pensamento das pessoas. O esclarecimento exige um processo gradual de educação, reflexão e autonomia.
