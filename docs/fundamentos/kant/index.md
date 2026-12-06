@@ -274,3 +274,33 @@ Assim, a mudança social também depende da formação de indivíduos capazes de
 
 **Ideia-chave:** derrubar uma estrutura de poder não significa transformar imediatamente o pensamento das pessoas. O esclarecimento exige um processo gradual de educação, reflexão e autonomia.
 
+
+### 8. Reforma das instituições
+
+Kant defende que as instituições precisam permitir o desenvolvimento do esclarecimento. Nenhuma geração deve impor às seguintes uma doutrina imutável que impeça o exercício da razão e a possibilidade de mudanças.
+
+**O direito de questionar as leis**
+
+Kant apresenta uma pergunta fundamental:
+
+> Poderia um povo impor a si próprio essa lei?
+
+Esse é um critério para avaliar as leis e as decisões políticas. Se um povo não poderia decidir legitimamente algo sobre si mesmo, um governante também não deveria impor essa decisão.
+
+**As instituições na sociedade**
+
+Na época de Kant, o professor destacou três instituições centrais:
+
+- **Igreja:** relacionada à fé e à orientação religiosa.
+- **Fisco:** responsável pelos recursos e impostos do Estado.
+- **Forças armadas:** relacionadas à força e à manutenção da ordem.
+
+Na discussão em sala, essa reflexão foi aproximada das instituições atuais, como universidades, MEC e SUS.
+
+**Instituições e transformação social**
+
+As instituições devem estar abertas ao diálogo, à crítica e à reforma. Quando impedem questionamentos ou tentam silenciar seus próprios membros, tornam-se obstáculos ao esclarecimento.
+
+O professor também relacionou esse debate ao racismo institucional e estrutural, destacando como determinadas práticas podem ser reproduzidas e legitimadas pelas instituições.
+
+**Ideia-chave:** nenhuma instituição deve impedir permanentemente a crítica e a transformação. O esclarecimento exige instituições abertas ao diálogo e à possibilidade de reforma.
