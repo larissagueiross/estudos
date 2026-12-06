@@ -210,3 +210,29 @@ Kant defende que a liberdade de fazer uso público da razão é indispensável a
 O professor também destacou que a liberdade de pensamento envolve outras liberdades, como a liberdade de expressão e a liberdade religiosa.
 
 **Ideia-chave:** a natureza oferece ao ser humano a capacidade de pensar, mas a liberdade política permite que essa capacidade seja exercida publicamente e contribua para o esclarecimento coletivo.
+
+
+### 6. Reforma e revolução
+
+Kant diferencia a transformação promovida por uma revolução da verdadeira mudança no modo de pensar de um povo.
+
+**Os limites da revolução**
+
+Uma revolução pode derrubar um governo despótico e acabar com uma situação de opressão. Entretanto, segundo Kant, ela não é suficiente para produzir uma verdadeira reforma do pensamento.
+
+Isso acontece porque novos preconceitos podem ocupar o lugar dos antigos, mantendo a população sob outras formas de orientação e dependência.
+
+**O esclarecimento como processo gradual**
+
+Para Kant, o público não se esclarece de uma só vez. A transformação do pensamento acontece lentamente, por meio do exercício da razão e da liberdade de reflexão.
+
+Na discussão em sala, o professor destacou que a revolução utiliza a força, enquanto o desenvolvimento da natureza racional exige reflexão e diálogo.
+
+**Relação com Paulo Freire**
+
+O professor aproximou essa discussão do pensamento de Paulo Freire: a educação não transforma diretamente a realidade; ela transforma as pessoas, que, por sua vez, podem transformar a realidade.
+
+Assim, a mudança social também depende da formação de indivíduos capazes de pensar criticamente e agir conscientemente.
+
+**Ideia-chave:** derrubar uma estrutura de poder não significa transformar imediatamente o pensamento das pessoas. O esclarecimento exige um processo gradual de educação, reflexão e autonomia.
+
