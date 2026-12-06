@@ -304,3 +304,29 @@ As instituições devem estar abertas ao diálogo, à crítica e à reforma. Qua
 O professor também relacionou esse debate ao racismo institucional e estrutural, destacando como determinadas práticas podem ser reproduzidas e legitimadas pelas instituições.
 
 **Ideia-chave:** nenhuma instituição deve impedir permanentemente a crítica e a transformação. O esclarecimento exige instituições abertas ao diálogo e à possibilidade de reforma.
+
+
+### 9. Época esclarecida ou época de esclarecimento?
+
+Kant questiona se a humanidade já vive em uma época esclarecida. Sua resposta é que ainda não vivemos em uma época plenamente esclarecida, mas em uma época de esclarecimento.
+
+**A diferença entre as duas ideias**
+
+- **Época esclarecida:** seria uma época em que a humanidade já tivesse alcançado plenamente o esclarecimento.
+- **Época de esclarecimento:** é um período em que os indivíduos e a coletividade estão avançando gradualmente em direção ao esclarecimento.
+
+Portanto, o esclarecimento não é algo concluído, mas um processo em desenvolvimento.
+
+**O contexto de Frederico II**
+
+Kant reconhece que, durante o governo de Frederico II, na Prússia, existiam condições políticas mais favoráveis à liberdade de pensamento, especialmente em matéria religiosa.
+
+Entretanto, essas condições não significavam que toda a população já tivesse alcançado o esclarecimento.
+
+**A explicação do professor**
+
+Na aula, o professor destacou que alguns indivíduos conseguiram se esclarecer por esforço próprio, mas a multidão ainda estava nesse processo.
+
+Também ressaltou a importância da tolerância e da liberdade religiosa. A liberdade de pensamento permite que outras formas de liberdade sejam desenvolvidas.
+
+**Ideia-chave:** não vivemos em uma humanidade plenamente esclarecida, mas em um processo histórico de esclarecimento, que depende da liberdade, da tolerância e do exercício público da razão.
