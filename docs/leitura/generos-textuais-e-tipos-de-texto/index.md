@@ -63,7 +63,7 @@ Estudo dos tipos textuais e das diferentes formas de organização linguística 
 
 ---
 
-## 9. Pontos de atenção para a prova
+## Pontos de atenção para a prova
 
 Algumas diferenças e afirmações podem gerar confusão. Vale revisar especialmente estas observações:
 
