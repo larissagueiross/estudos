@@ -28,7 +28,7 @@ Estudo dos elementos que constituem o texto como unidade de comunicação e dos 
 
 Estudo dos gêneros como formas de comunicação social e dos tipos textuais como diferentes formas de organização linguística.
 
-[📖 Acessar conteúdo →](generos-textuais-e-tipos-de-textos/)
+[📖 Acessar conteúdo →](generos-textuais-e-tipos-de-texto/)
 
 ---
 
