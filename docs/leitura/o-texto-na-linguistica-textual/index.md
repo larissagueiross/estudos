@@ -5,13 +5,27 @@ Estudo da concepção de texto na perspectiva da Linguística Textual, com ênfa
 
 ---
 
+
 ## 📁 Acervo de estudo
 
-Materiais utilizados como referência para a construção deste conteúdo:
+Materiais de referência utilizados durante as aulas, organizados para facilitar o acesso e a consulta.
 
-- **Texto-base:** KOCH, Ingedore Grunfeld Villaça; ELIAS, Vanda Maria. O texto na linguística textual. In: BATISTA, Ronaldo de Oliveira (org.). *O texto e seus conceitos*. São Paulo: Parábola, 2016. Capítulo 3.
-- **Slides:** SANTOS, Eudes. O texto na linguística textual. UFAPE.
-- **Guia de estudo:** O Texto na Linguística Textual.
+### 📚 Materiais da disciplina
+
+- **Texto-base — Koch e Elias (2016)**
+  [Acessar PDF →]((https://drive.google.com/file/d/1-5xhcmSGFw4sr0xRKhTRfGvC29PQ4-4a/view?usp=drive_link))
+
+- **Slides da aula — Eudes Santos**
+  [Acessar slides →]((https://docs.google.com/presentation/d/140R0aUk3EW8dLVM_S3zooHV6LwfM2hmN/edit?usp=drive_link&ouid=108187572690191971543&rtpof=true&sd=true))
+
+- **Guia de estudo — O Texto na Linguística Textual**
+  [Acessar guia →]((https://drive.google.com/file/d/1UJf8S3oG6e2fDFuQRsYAsERAE-U0x46o/view?usp=drive_link))
+
+### 📝 Anotações da aula
+
+Espaço destinado aos registros pessoais, observações do professor e complementações realizadas durante as aulas.
+
+[ Acessar anotações da aula →]((https://drive.google.com/drive/folders/1bo0OP7ZV_36GWa5cy0MjR3qpJl7mtFYB?usp=drive_link))
 
 ---
 
