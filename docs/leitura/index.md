@@ -1,29 +1,21 @@
 
-# Leitura e Produção de Textos 📖
+# Leitura e Produção de Textos 📚
 
 Espaço de estudos da disciplina!
 
-Aqui vou organizar os conteúdos das aulas, anotações, leituras e atividades.
+Aqui vou organizar os conteúdos das aulas, conceitos da Linguística Textual, estudos sobre leitura, interpretação e produção de textos.
 
 ## Conteúdos da disciplina
 
-Espaço destinado aos assuntos estudados durante o período.
+Espaço destinado aos temas estudados durante o período.
 
-## Anotações das aulas
+### 01. O Texto na Linguística Textual
 
-- Anotações e registros;
-- Conceitos importantes;
-- Discussões realizadas em sala.
+[Acessar conteúdo →](o-texto-na-linguistica-textual/)
 
-## Materiais de estudo
+---
 
-- Textos trabalhados;
-- Referências bibliográficas;
-- Materiais complementares.
+## 📁 Acervo da disciplina
 
-## Revisão
+Espaço destinado aos materiais utilizados nas aulas, textos de referência, slides e guias de estudo.
 
-- Resumos;
-- Flashcards;
-- Exercícios;
-- Preparação para avaliações.
