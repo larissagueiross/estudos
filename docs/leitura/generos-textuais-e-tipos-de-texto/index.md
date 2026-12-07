@@ -45,9 +45,4 @@ Marcuschi destaca que os gêneros se caracterizam principalmente por suas funç�
 **Ideia fundamental:** os gêneros textuais não são apenas estruturas de escrita, mas formas de ação social utilizadas para estabelecer a comunicação e alcançar 
 diferentes objetivos nas situações de interação.
 
-- Leitura e Produção Textual:
-    - Gêneros e Tipos Textuais:
-        - Visão geral: leitura-e-producao-textual/generos-e-tipos-textuais/index.md
-        - Capítulo 1 — Gêneros Textuais: leitura-e-producao-textual/generos-e-tipos-textuais/01-generos-textuais.md
-        - Capítulo 2 — Tipos Textuais: leitura-e-producao-textual/generos-e-tipos-textuais/02-tipos-textuais.md
 
