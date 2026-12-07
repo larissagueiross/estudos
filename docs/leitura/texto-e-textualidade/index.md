@@ -7,27 +7,27 @@ Estudo dos elementos que constituem o texto como unidade de comunicação, consi
 
 ## 📁 Acervo de estudo
 
-Materiais de referência utilizados durante as aulas.
+Materiais de referência utilizados durante as aulas, organizados para facilitar o acesso e a consulta.
 
 ### 📚 Materiais da disciplina
 
 **1. Texto-base — Capítulo I: Texto e textualidade**
 
-[📖 Acessar texto em PDF →](COLE_LINK_DO_TEXTO)
+[📖 Acessar texto em PDF →](https://drive.google.com/file/d/1uWNDjG-lRUcIHXE1W6B0aRVq6kCQo9XH/view?usp=drive_link)
 
 **2. Slides da aula — Eudes Santos**
 
-[📊 Acessar apresentação →](COLE_LINK_DOS_SLIDES)
+[📊 Acessar apresentação →](https://docs.google.com/presentation/d/1plwH_dZAeCOONbi6fOhTjSZyy-KEN9sy/edit?usp=drive_link&ouid=108187572690191971543&rtpof=true&sd=true)
 
 **3. Guia de estudo — Texto e Textualidade**
 
-[📝 Acessar guia em PDF →](COLE_LINK_DO_GUIA)
+[📝 Acessar guia em PDF →](https://drive.google.com/file/d/19d8L3HDjEUEqDsrNXdMO8TmQ7gbk-o1Q/view?usp=drive_link)
 
 ### 🖊️ Anotações da aula
 
 Espaço destinado aos registros pessoais, observações do professor e complementações realizadas durante as aulas.
 
-[📂 Acessar anotações da aula →](COLE_LINK_DAS_ANOTACOES)
+[📂 Acessar pasta de anotações →](https://drive.google.com/drive/folders/1bo0OP7ZV_36GWa5cy0MjR3qpJl7mtFYB?usp=drive_link)
 
 ---
 
