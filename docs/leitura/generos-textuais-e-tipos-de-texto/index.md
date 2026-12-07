@@ -45,4 +45,20 @@ Marcuschi destaca que os gêneros se caracterizam principalmente por suas funç�
 **Ideia fundamental:** os gêneros textuais não são apenas estruturas de escrita, mas formas de ação social utilizadas para estabelecer a comunicação e alcançar 
 diferentes objetivos nas situações de interação.
 
+---
+
+## 📖 Conteúdo da disciplina
+
+### Capítulo 1 — Gêneros Textuais
+
+Estudo dos gêneros como formas de comunicação construídas social e historicamente.
+
+[📚 Acessar Capítulo 1 — Gêneros Textuais →](01-generos-textuais.md)
+
+### Capítulo 2 — Tipos Textuais
+
+Estudo dos tipos textuais e das diferentes formas de organização linguística dos textos.
+
+[📝 Acessar Capítulo 2 — Tipos Textuais →](02-tipos-textuais.md)
+
 
