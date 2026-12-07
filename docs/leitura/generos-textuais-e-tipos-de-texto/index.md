@@ -43,3 +43,4 @@ São fenômenos históricos e culturais, construídos coletivamente e constantem
 Marcuschi destaca que os gêneros se caracterizam principalmente por suas funções comunicativas e sociais, enquanto Bakhtin os compreende como tipos relativamente estáveis de enunciados.
 
 **Ideia fundamental:** os gêneros textuais não são apenas estruturas de escrita, mas formas de ação social utilizadas para estabelecer a comunicação e alcançar diferentes objetivos nas situações de interação.
+
